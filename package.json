@@ -1,0 +1,1 @@
+{"description":"Coppercrest Plumbing — public website with service-request backend and admin panel. Zero npm dependencies; uses Node.js built-ins only.","engines":{"node":">=22.5"},"main":"server.js","name":"coppercrest-plumbing","private":true,"scripts":{"hash-password":"node scripts/hash-password.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
